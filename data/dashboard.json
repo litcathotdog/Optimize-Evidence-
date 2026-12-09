@@ -1,14 +1,14 @@
 {
   "metadata": {
-    "generated_at": "2026-12-08T03:33:09.148525+00:00",
+    "generated_at": "2026-12-09T00:45:11.074173+00:00",
     "dashboard_version": "1.0"
   },
   "overview": {
     "total_papers": 150,
-    "knowledge_graph_nodes": 353,
-    "knowledge_graph_edges": 1148,
+    "knowledge_graph_nodes": 364,
+    "knowledge_graph_edges": 1125,
     "practice_informing_papers": 0,
-    "high_priority_papers": 8,
+    "high_priority_papers": 5,
     "conflicting_evidence_topics": 10,
     "evidence_gaps": 10
   },
@@ -67,19 +67,6 @@
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43142266/"
     },
     {
-      "paper_id": "paper:pmid:43059093",
-      "title": "Effects of dietary nitrate supplementation in team sport athletes: a systematic review and meta-analysis.",
-      "clinical_area": "Sports performance",
-      "study_design": "Systematic review and meta-analysis",
-      "evidence_score": 9,
-      "statistics_score": 6,
-      "practitioner_relevance": 8,
-      "journal_club_priority": 7.4,
-      "practice_readiness": "Promising but preliminary",
-      "result_direction": "unclear",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43059093/"
-    },
-    {
       "paper_id": "paper:pmid:43139147",
       "title": "Comparative Efficacy of Selected Non-surgical Treatments for Hip Osteoarthritis Across Multiple Time Windows: A Systematic Review and Network Meta-analysis of 35 Randomized Trials.",
       "clinical_area": "Orthobiologics and regenerative medicine",
@@ -91,19 +78,6 @@
       "practice_readiness": "Research-generating",
       "result_direction": "favorable",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43139147/"
-    },
-    {
-      "paper_id": "paper:pmid:43061421",
-      "title": "The addition of remplissage to arthroscopic labral repair is associated with lower rates of recurrent instability and higher rates of return to sport for patients with on-track Hill-Sachs lesions: a systematic review and meta-analysis of comparative studies.",
-      "clinical_area": "Ligament and return-to-sport rehabilitation",
-      "study_design": "Systematic review and meta-analysis",
-      "evidence_score": 9,
-      "statistics_score": 6,
-      "practitioner_relevance": 7,
-      "journal_club_priority": 7.15,
-      "practice_readiness": "Promising but preliminary",
-      "result_direction": "unclear",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43061421/"
     },
     {
       "paper_id": "paper:pmid:43142587",
@@ -132,19 +106,6 @@
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43146953/"
     },
     {
-      "paper_id": "paper:pmid:43086582",
-      "title": "Effects of Ischemic Preconditioning on Post-exercise Injury Biomarkers, DOMS, and Endothelial Function: A Systematic Review and Meta-analysis.",
-      "clinical_area": "Muscle injury and recovery",
-      "study_design": "Systematic review and meta-analysis",
-      "evidence_score": 8,
-      "statistics_score": 6,
-      "practitioner_relevance": 7,
-      "journal_club_priority": 7.1,
-      "practice_readiness": "Promising but preliminary",
-      "result_direction": "favorable",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43086582/"
-    },
-    {
       "paper_id": "paper:pmid:43107160",
       "title": "Comparison of Different Doses of Corticosteroids in Local Infiltration Analgesia for Total Knee Arthroplasty: A Prospective Randomized Controlled Trial Protocol.",
       "clinical_area": "Cartilage and joint health",
@@ -158,19 +119,6 @@
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43107160/"
     },
     {
-      "paper_id": "paper:pmid:43056144",
-      "title": "Lower-limb performance and muscle soreness after short-term dark chocolate intake in CrossFit®-trained women: an exploratory secondary analysis.",
-      "clinical_area": "Muscle injury and recovery",
-      "study_design": "Randomized controlled trial",
-      "evidence_score": 8,
-      "statistics_score": 5,
-      "practitioner_relevance": 8,
-      "journal_club_priority": 6.9,
-      "practice_readiness": "Promising but preliminary",
-      "result_direction": "unclear",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43056144/"
-    },
-    {
       "paper_id": "paper:pmid:43147092",
       "title": "Lower 24-month patient-reported outcomes after anterior cruciate ligament reconstruction with autologous chondrocyte implantation versus isolated anterior cruciate ligament reconstruction: A propensity score-matched study of the German Arthroscopy Registry (DART) and German Cartilage Registry (KnorpelRegister DGOU).",
       "clinical_area": "Cartilage and joint health",
@@ -182,41 +130,93 @@
       "practice_readiness": "Promising but preliminary",
       "result_direction": "unclear",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43147092/"
+    },
+    {
+      "paper_id": "paper:pmid:43141590",
+      "title": "A Clinical Trial Pilot Protocol Testing Rehabilitation with Exercise and Psychological Support (REPS) for Patients Undergoing Anterior Cruciate Ligament Reconstruction.",
+      "clinical_area": "Ligament and return-to-sport rehabilitation",
+      "study_design": "Randomized controlled trial",
+      "evidence_score": 8,
+      "statistics_score": 2,
+      "practitioner_relevance": 10,
+      "journal_club_priority": 6.8,
+      "practice_readiness": "Research-generating",
+      "result_direction": "unclear",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43141590/"
+    },
+    {
+      "paper_id": "paper:pmid:43144280",
+      "title": "Meniscal Repair Survivorship in Diabetic Patients: Hyperglycemia, Healing, and Osteoarthritis Progression.",
+      "clinical_area": "Orthobiologics and regenerative medicine",
+      "study_design": "Prospective cohort study",
+      "evidence_score": 8,
+      "statistics_score": 2,
+      "practitioner_relevance": 10,
+      "journal_club_priority": 6.8,
+      "practice_readiness": "Research-generating",
+      "result_direction": "unclear",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43144280/"
+    },
+    {
+      "paper_id": "paper:pmid:43114992",
+      "title": "Adding Blood Flow Restriction to Strengthening Exercises in Management of Patellofemoral Pain Syndrome.",
+      "clinical_area": "Cartilage and joint health",
+      "study_design": "Randomized controlled trial",
+      "evidence_score": 9,
+      "statistics_score": 2,
+      "practitioner_relevance": 8,
+      "journal_club_priority": 6.6,
+      "practice_readiness": "Research-generating",
+      "result_direction": "favorable",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43114992/"
+    },
+    {
+      "paper_id": "paper:pmid:43130926",
+      "title": "Potential Sporting Applications for Palmitoylethanolamide (PEA): A Narrative Review.",
+      "clinical_area": "Recovery physiology",
+      "study_design": "Randomized controlled trial",
+      "evidence_score": 8,
+      "statistics_score": 2,
+      "practitioner_relevance": 9,
+      "journal_club_priority": 6.55,
+      "practice_readiness": "Research-generating",
+      "result_direction": "unfavorable",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43130926/"
     }
   ],
   "specialty_summary": [
     {
       "specialty": "sports_performance",
-      "paper_count": 103
+      "paper_count": 94
     },
     {
       "specialty": "womens_athlete_health",
-      "paper_count": 36
+      "paper_count": 31
     },
     {
       "specialty": "regenerative_medicine",
-      "paper_count": 21
+      "paper_count": 27
     },
     {
       "specialty": "biomechanics",
-      "paper_count": 21
+      "paper_count": 18
     }
   ],
   "practice_readiness": [
     {
       "category": "Research-generating",
-      "paper_count": 132
+      "paper_count": 141
     },
     {
       "category": "Promising but preliminary",
-      "paper_count": 18
+      "paper_count": 9
     }
   ],
   "evidence_gaps": [
     {
       "concept": "Sports Performance",
       "concept_type": "specialty",
-      "paper_count": 103,
+      "paper_count": 94,
       "reasons": [
         "Average evidence quality is low.",
         "No paper is currently classified as practice-informing.",
@@ -226,7 +226,7 @@
     {
       "concept": "Recovery",
       "concept_type": "performance_outcome",
-      "paper_count": 77,
+      "paper_count": 69,
       "reasons": [
         "Average evidence quality is low.",
         "No paper is currently classified as practice-informing.",
@@ -236,18 +236,9 @@
     {
       "concept": "Function",
       "concept_type": "outcome",
-      "paper_count": 49,
+      "paper_count": 57,
       "reasons": [
         "Average evidence quality is low.",
-        "No paper is currently classified as practice-informing.",
-        "The available papers contain potentially conflicting result directions."
-      ]
-    },
-    {
-      "concept": "Performance",
-      "concept_type": "outcome",
-      "paper_count": 45,
-      "reasons": [
         "No paper is currently classified as practice-informing.",
         "The available papers contain potentially conflicting result directions."
       ]
@@ -255,26 +246,7 @@
     {
       "concept": "Recovery",
       "concept_type": "outcome",
-      "paper_count": 45,
-      "reasons": [
-        "Average evidence quality is low.",
-        "No paper is currently classified as practice-informing.",
-        "The available papers contain potentially conflicting result directions."
-      ]
-    },
-    {
-      "concept": "Ligament and return-to-sport rehabilitation",
-      "concept_type": "clinical_area",
-      "paper_count": 36,
-      "reasons": [
-        "No paper is currently classified as practice-informing.",
-        "The available papers contain potentially conflicting result directions."
-      ]
-    },
-    {
-      "concept": "Womens Athlete Health",
-      "concept_type": "specialty",
-      "paper_count": 36,
+      "paper_count": 40,
       "reasons": [
         "Average evidence quality is low.",
         "No paper is currently classified as practice-informing.",
@@ -284,25 +256,54 @@
     {
       "concept": "Pain",
       "concept_type": "outcome",
-      "paper_count": 33,
+      "paper_count": 37,
       "reasons": [
         "No paper is currently classified as practice-informing.",
         "The available papers contain potentially conflicting result directions."
       ]
     },
     {
-      "concept": "Strength",
+      "concept": "Performance",
       "concept_type": "outcome",
-      "paper_count": 24,
+      "paper_count": 36,
+      "reasons": [
+        "Average evidence quality is low.",
+        "No paper is currently classified as practice-informing.",
+        "The available papers contain potentially conflicting result directions."
+      ]
+    },
+    {
+      "concept": "Womens Athlete Health",
+      "concept_type": "specialty",
+      "paper_count": 31,
       "reasons": [
         "Average evidence quality is low.",
         "No paper is currently classified as practice-informing."
       ]
     },
     {
-      "concept": "Strength",
-      "concept_type": "performance_outcome",
-      "paper_count": 23,
+      "concept": "Ligament and return-to-sport rehabilitation",
+      "concept_type": "clinical_area",
+      "paper_count": 30,
+      "reasons": [
+        "No paper is currently classified as practice-informing.",
+        "The available papers contain potentially conflicting result directions."
+      ]
+    },
+    {
+      "concept": "Regenerative Medicine",
+      "concept_type": "specialty",
+      "paper_count": 27,
+      "reasons": [
+        "Average evidence quality is low.",
+        "No paper is currently classified as practice-informing.",
+        "The available papers contain potentially conflicting result directions."
+      ]
+    },
+    {
+      "concept": "Cartilage and joint health",
+      "concept_type": "clinical_area",
+      "paper_count": 25,
       "reasons": [
         "No paper is currently classified as practice-informing.",
         "The available papers contain potentially conflicting result directions."
@@ -313,90 +314,90 @@
     {
       "concept": "Sports Performance",
       "concept_type": "specialty",
-      "paper_count": 103,
-      "favorable": 5,
-      "neutral": 5,
+      "paper_count": 94,
+      "favorable": 4,
+      "neutral": 7,
       "unfavorable": 3,
       "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
     },
     {
       "concept": "Recovery",
       "concept_type": "performance_outcome",
-      "paper_count": 77,
-      "favorable": 5,
-      "neutral": 2,
+      "paper_count": 69,
+      "favorable": 3,
+      "neutral": 4,
       "unfavorable": 3,
       "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
     },
     {
       "concept": "Function",
       "concept_type": "outcome",
-      "paper_count": 49,
-      "favorable": 4,
-      "neutral": 2,
-      "unfavorable": 2,
-      "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
-    },
-    {
-      "concept": "Performance",
-      "concept_type": "outcome",
-      "paper_count": 45,
-      "favorable": 3,
-      "neutral": 3,
+      "paper_count": 57,
+      "favorable": 6,
+      "neutral": 4,
       "unfavorable": 2,
       "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
     },
     {
       "concept": "Recovery",
       "concept_type": "outcome",
-      "paper_count": 45,
-      "favorable": 2,
-      "neutral": 1,
+      "paper_count": 40,
+      "favorable": 1,
+      "neutral": 2,
+      "unfavorable": 2,
+      "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
+    },
+    {
+      "concept": "Pain",
+      "concept_type": "outcome",
+      "paper_count": 37,
+      "favorable": 4,
+      "neutral": 2,
+      "unfavorable": 1,
+      "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
+    },
+    {
+      "concept": "Performance",
+      "concept_type": "outcome",
+      "paper_count": 36,
+      "favorable": 1,
+      "neutral": 4,
       "unfavorable": 2,
       "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
     },
     {
       "concept": "Ligament and return-to-sport rehabilitation",
       "concept_type": "clinical_area",
-      "paper_count": 36,
+      "paper_count": 30,
       "favorable": 2,
       "neutral": 5,
       "unfavorable": 0,
       "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
     },
     {
-      "concept": "Womens Athlete Health",
+      "concept": "Regenerative Medicine",
       "concept_type": "specialty",
-      "paper_count": 36,
-      "favorable": 2,
+      "paper_count": 27,
+      "favorable": 1,
       "neutral": 1,
       "unfavorable": 1,
       "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
     },
     {
-      "concept": "Pain",
-      "concept_type": "outcome",
-      "paper_count": 33,
-      "favorable": 3,
-      "neutral": 1,
-      "unfavorable": 1,
-      "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
-    },
-    {
-      "concept": "Strength",
-      "concept_type": "performance_outcome",
-      "paper_count": 23,
+      "concept": "Cartilage and joint health",
+      "concept_type": "clinical_area",
+      "paper_count": 25,
       "favorable": 2,
-      "neutral": 2,
+      "neutral": 1,
       "unfavorable": 0,
       "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
     },
     {
-      "concept": "Recovery physiology",
+      "concept": "Orthobiologics and regenerative medicine",
       "concept_type": "clinical_area",
-      "paper_count": 23,
-      "favorable": 2,
-      "neutral": 0,
+      "paper_count": 25,
+      "favorable": 1,
+      "neutral": 1,
       "unfavorable": 1,
       "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
     }
