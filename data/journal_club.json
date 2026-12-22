@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-21T22:05:56.799467+00:00",
+    "generated_at": "2026-12-22T20:26:38.605412+00:00",
     "journal_club_version": "1.0",
     "source_graph": "data/knowledge_graph.json",
     "source_database": "data/evidence_database.json",
@@ -197,41 +197,6 @@
       "journal_club_priority": 7.65
     },
     {
-      "paper_id": "paper:pmid:43202717",
-      "pmid": "43202717",
-      "doi": "10.1002/ksa.70717",
-      "title": "Orthobiologic augmentation of microfracture for knee cartilage lesions: A systematic review and platelet-rich plasma meta-analysis.",
-      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
-      "publication_date": "2026 12 17",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43202717/",
-      "study_design": "Meta-analysis",
-      "sample_size": null,
-      "evidence_strength": "Moderate",
-      "risk_of_bias": "Low or unclear",
-      "statistical_confidence": "Low",
-      "practice_readiness": "Promising but preliminary",
-      "clinical_area": "Orthobiologics and regenerative medicine",
-      "result_direction": "favorable",
-      "clinical_summary": "This meta-analysis addresses Orthobiologics and regenerative medicine. The reported population was: Population not clearly extractable from the abstract. The intervention or exposure was: Intervention or exposure not clearly extractable from the abstract. The abstract reports a favorable association or treatment effect.",
-      "practitioner_takeaway": "This paper provides potentially useful evidence in Orthobiologics and regenerative medicine, but the findings should be treated as preliminary. The abstract reports a favorable association or treatment effect. It should support rather than replace established clinical reasoning and guidelines.",
-      "research_takeaway": "Future studies should address the identified reporting and methodological limitations, particularly around effect estimates, precision, confounding, and clinical importance where applicable.",
-      "major_cautions": [
-        "The abstract does not provide enough information for a complete risk-of-bias assessment.",
-        "The total analyzed sample size could not be reliably identified.",
-        "The abstract does not clearly report statistical heterogeneity.",
-        "The abstract does not clearly report an assessment of publication bias."
-      ],
-      "specialist_takeaways": {
-        "regenerative_medicine": "This paper evaluates Platelet-rich plasma in relation to Cartilage, Bone. Domain confidence is high. Full-text review should verify preparation, dose, comparator, safety, and clinical applicability before treatment decisions."
-      },
-      "evidence_score": 8,
-      "statistics_score": 6,
-      "practitioner_relevance": 9,
-      "translation_priority": 7,
-      "requires_full_text_review": true,
-      "journal_club_priority": 7.6
-    },
-    {
       "paper_id": "paper:pmid:43215965",
       "pmid": "43215965",
       "doi": "10.1080/15502783.2026.2759423",
@@ -303,37 +268,78 @@
       "journal_club_priority": 7.4
     },
     {
-      "paper_id": "paper:pmid:43202803",
-      "pmid": "43202803",
-      "doi": "10.1002/ksa.70750",
-      "title": "Lateral extra-articular procedures are associated with lower study-defined failure rates and postoperative laxity after revision anterior cruciate ligament reconstruction: A systematic review with pairwise and exploratory network meta-analysis.",
-      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
-      "publication_date": "2026 12 17",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43202803/",
-      "study_design": "Systematic review and meta-analysis",
-      "sample_size": 1513,
+      "paper_id": "paper:pmid:43194549",
+      "pmid": "43194549",
+      "doi": "10.1177/19417381261508294",
+      "title": "Return to Sport After Anterior Cruciate Ligament Reconstruction: Evolving Evidence on Criteria, Timing, and Risk Management.",
+      "journal": "Sports health",
+      "publication_date": "2026 12 15",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43194549/",
+      "study_design": "Systematic review",
+      "sample_size": null,
       "evidence_strength": "Strong",
       "risk_of_bias": "Low or unclear",
-      "statistical_confidence": "Low",
-      "practice_readiness": "Promising but preliminary",
+      "statistical_confidence": "Very low",
+      "practice_readiness": "Research-generating",
       "clinical_area": "Ligament and return-to-sport rehabilitation",
-      "result_direction": "unclear",
-      "clinical_summary": "This systematic review and meta-analysis addresses Ligament and return-to-sport rehabilitation. The reported population was: patients The intervention or exposure was: Intervention or exposure not clearly extractable from the abstract. The direction and clinical magnitude of the findings are not reliably extractable.",
-      "practitioner_takeaway": "This paper provides potentially useful evidence in Ligament and return-to-sport rehabilitation, but the findings should be treated as preliminary. The direction and clinical magnitude of the findings are not reliably extractable. It should support rather than replace established clinical reasoning and guidelines.",
+      "result_direction": "unfavorable",
+      "clinical_summary": "This systematic review addresses Ligament and return-to-sport rehabilitation. The reported population was: Population not clearly extractable from the abstract. The intervention or exposure was: Intervention or exposure not clearly extractable from the abstract. The abstract reports a potentially unfavorable effect or increased risk.",
+      "practitioner_takeaway": "This paper currently provides limited practice-changing evidence in Ligament and return-to-sport rehabilitation. The abstract reports a potentially unfavorable effect or increased risk. It is more useful for hypothesis generation or identifying future research needs.",
       "research_takeaway": "Future studies should address the identified reporting and methodological limitations, particularly around effect estimates, precision, confounding, and clinical importance where applicable.",
       "major_cautions": [
-        "The observational design may be affected by confounding and cannot establish causality.",
-        "The abstract does not clearly report statistical heterogeneity.",
-        "The abstract does not clearly report an assessment of publication bias.",
+        "The abstract does not provide enough information for a complete risk-of-bias assessment.",
+        "The statistical test or model is not clearly identifiable from the abstract.",
+        "The total analyzed sample size could not be reliably identified.",
         "Clinical importance or a minimally important difference is not clearly discussed."
       ],
-      "specialist_takeaways": {},
+      "specialist_takeaways": {
+        "sports_performance": "The study is relevant to Strength, Return to sport. Sports-performance confidence is high. Transfer to competitive athletes depends on training status, intervention specificity, outcome validity, and similarity to real competition demands.",
+        "womens_athlete_health": "This paper addresses Female injury risk. Women's-athlete-health confidence is high. Interpretation should consider whether female participants were adequately represented, whether sex-specific analyses were performed, and whether menstrual, hormonal, bone-health, and training variables were measured appropriately."
+      },
       "evidence_score": 9,
-      "statistics_score": 6,
-      "practitioner_relevance": 7,
+      "statistics_score": 2,
+      "practitioner_relevance": 10,
       "translation_priority": 7,
       "requires_full_text_review": true,
-      "journal_club_priority": 7.15
+      "journal_club_priority": 7.35
+    },
+    {
+      "paper_id": "paper:pmid:43224628",
+      "pmid": "43224628",
+      "doi": "10.1097/jsm.0000000000001543",
+      "title": "Sex Differences in Long-Term Activity Participation After Anterior Cruciate Ligament Reconstruction: A 10-Year Follow-Up of a Randomized Clinical Trial.",
+      "journal": "Clinical journal of sport medicine : official journal of the Canadian Academy of Sport Medicine",
+      "publication_date": "2026 12 22",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43224628/",
+      "study_design": "Randomized controlled trial",
+      "sample_size": null,
+      "evidence_strength": "Strong",
+      "risk_of_bias": "Low or unclear",
+      "statistical_confidence": "Very low",
+      "practice_readiness": "Research-generating",
+      "clinical_area": "Ligament and return-to-sport rehabilitation",
+      "result_direction": "unclear",
+      "clinical_summary": "This randomized controlled trial addresses Ligament and return-to-sport rehabilitation. The reported population was: Population not clearly extractable from the abstract. The intervention or exposure was: Intervention or exposure not clearly extractable from the abstract. The direction and clinical magnitude of the findings are not reliably extractable.",
+      "practitioner_takeaway": "This paper currently provides limited practice-changing evidence in Ligament and return-to-sport rehabilitation. The direction and clinical magnitude of the findings are not reliably extractable. It is more useful for hypothesis generation or identifying future research needs.",
+      "research_takeaway": "Future studies should address the identified reporting and methodological limitations, particularly around effect estimates, precision, confounding, and clinical importance where applicable.",
+      "major_cautions": [
+        "The abstract does not provide enough information for a complete risk-of-bias assessment.",
+        "Statistical significance is reported without a clearly identified confidence interval.",
+        "The statistical test or model is not clearly identifiable from the abstract.",
+        "The total analyzed sample size could not be reliably identified.",
+        "The abstract does not identify an intention-to-treat analysis.",
+        "Clinical importance or a minimally important difference is not clearly discussed."
+      ],
+      "specialist_takeaways": {
+        "sports_performance": "The study is relevant to Return to sport. Sports-performance confidence is high. Transfer to competitive athletes depends on training status, intervention specificity, outcome validity, and similarity to real competition demands.",
+        "womens_athlete_health": "This paper addresses Female injury risk. Women's-athlete-health confidence is high. Interpretation should consider whether female participants were adequately represented, whether sex-specific analyses were performed, and whether menstrual, hormonal, bone-health, and training variables were measured appropriately."
+      },
+      "evidence_score": 9,
+      "statistics_score": 4,
+      "practitioner_relevance": 9,
+      "translation_priority": 7,
+      "requires_full_text_review": true,
+      "journal_club_priority": 7.25
     },
     {
       "paper_id": "paper:pmid:43216142",
@@ -503,23 +509,57 @@
         "specialist_takeaway": "This paper addresses female-athlete health. Women's-athlete-health confidence is high. Interpretation should consider whether female participants were adequately represented, whether sex-specific analyses were performed, and whether menstrual, hormonal, bone-health, and training variables were measured appropriately."
       },
       {
-        "paper_id": "paper:pmid:43172271",
-        "title": "Burden of osteoarthritis and its risk factors in the Chinese population aged 50-74 years: An analysis based on GBD and CHARLS.",
-        "journal_club_priority": 6.35,
-        "evidence_score": 7,
+        "paper_id": "paper:pmid:43194549",
+        "title": "Return to Sport After Anterior Cruciate Ligament Reconstruction: Evolving Evidence on Criteria, Timing, and Risk Management.",
+        "journal_club_priority": 7.35,
+        "evidence_score": 9,
         "specialist_confidence": "High",
-        "specialist_takeaway": "This paper addresses Hormonal physiology. Women's-athlete-health confidence is high. Interpretation should consider whether female participants were adequately represented, whether sex-specific analyses were performed, and whether menstrual, hormonal, bone-health, and training variables were measured appropriately."
+        "specialist_takeaway": "This paper addresses Female injury risk. Women's-athlete-health confidence is high. Interpretation should consider whether female participants were adequately represented, whether sex-specific analyses were performed, and whether menstrual, hormonal, bone-health, and training variables were measured appropriately."
+      }
+    ],
+    "biomechanics": [
+      {
+        "paper_id": "paper:pmid:43203278",
+        "title": "Global epidemiology and risk factors for musculoskeletal injuries in track and field athletes: a systematic review and meta-analysis.",
+        "journal_club_priority": 7.4,
+        "evidence_score": 9,
+        "specialist_confidence": "High",
+        "specialist_takeaway": "This study evaluates biomechanical outcomes. Biomechanics confidence is high. Interpret mechanical changes separately from clinical significance; changes in joint angles, forces, or stiffness do not necessarily translate into better performance or lower injury risk."
+      },
+      {
+        "paper_id": "paper:pmid:43216142",
+        "title": "Medial meniscectomy is associated with a distinct landing strategy compared with medial meniscal repair or no medial meniscal procedure after anterior cruciate ligament reconstruction.",
+        "journal_club_priority": 7.05,
+        "evidence_score": 6,
+        "specialist_confidence": "High",
+        "specialist_takeaway": "This study evaluates Landing mechanics. Biomechanics confidence is high. Interpret mechanical changes separately from clinical significance; changes in joint angles, forces, or stiffness do not necessarily translate into better performance or lower injury risk."
+      },
+      {
+        "paper_id": "paper:pmid:43216079",
+        "title": "Sex Differences in Trunk Kinematics During Landing: Implications for Biomechanical Pathways Linked to Non-contact ACL Injury Risk: A Systematic Review.",
+        "journal_club_priority": 6.25,
+        "evidence_score": 8,
+        "specialist_confidence": "High",
+        "specialist_takeaway": "This study evaluates Kinematics, Landing mechanics. Biomechanics confidence is high. Interpret mechanical changes separately from clinical significance; changes in joint angles, forces, or stiffness do not necessarily translate into better performance or lower injury risk."
+      },
+      {
+        "paper_id": "paper:pmid:43094220",
+        "title": "Effects of a commercially available sugar-free energy drink on hitting exit velocity in experienced baseball and softball players: a randomized crossover trial.",
+        "journal_club_priority": 6.15,
+        "evidence_score": 8,
+        "specialist_confidence": "High",
+        "specialist_takeaway": "This study evaluates biomechanical outcomes. Biomechanics confidence is high. Interpret mechanical changes separately from clinical significance; changes in joint angles, forces, or stiffness do not necessarily translate into better performance or lower injury risk."
+      },
+      {
+        "paper_id": "paper:pmid:43210749",
+        "title": "Gender and sport-type differences in artificial intelligence-derived movement quality indicators among youth multi-sport athletes.",
+        "journal_club_priority": 6.1,
+        "evidence_score": 6,
+        "specialist_confidence": "Moderate",
+        "specialist_takeaway": "This study evaluates biomechanical outcomes. Biomechanics confidence is moderate. Interpret mechanical changes separately from clinical significance; changes in joint angles, forces, or stiffness do not necessarily translate into better performance or lower injury risk."
       }
     ],
     "regenerative_medicine": [
-      {
-        "paper_id": "paper:pmid:43202717",
-        "title": "Orthobiologic augmentation of microfracture for knee cartilage lesions: A systematic review and platelet-rich plasma meta-analysis.",
-        "journal_club_priority": 7.6,
-        "evidence_score": 8,
-        "specialist_confidence": "High",
-        "specialist_takeaway": "This paper evaluates Platelet-rich plasma in relation to Cartilage, Bone. Domain confidence is high. Full-text review should verify preparation, dose, comparator, safety, and clinical applicability before treatment decisions."
-      },
       {
         "paper_id": "paper:pmid:43206698",
         "title": "Revision and Salvage Management of Failed Osteochondral Lesions of the Talus: Proceedings of the International Consensus Meetings on Cartilage Repair of the Ankle.",
@@ -527,6 +567,14 @@
         "evidence_score": 9,
         "specialist_confidence": "Moderate",
         "specialist_takeaway": "This paper evaluates regenerative intervention in relation to Cartilage, Joint / osteoarthritis. Domain confidence is moderate. Full-text review should verify preparation, dose, comparator, safety, and clinical applicability before treatment decisions."
+      },
+      {
+        "paper_id": "paper:pmid:43143994",
+        "title": "Orthobiologics in the Upper Extremity: Osteoarthritis and Joint Degeneration.",
+        "journal_club_priority": 6.05,
+        "evidence_score": 8,
+        "specialist_confidence": "High",
+        "specialist_takeaway": "This paper evaluates Platelet-rich plasma, Mesenchymal cell therapy, Hyaluronic acid in relation to Joint / osteoarthritis. Domain confidence is high. Full-text review should verify preparation, dose, comparator, safety, and clinical applicability before treatment decisions."
       },
       {
         "paper_id": "paper:pmid:43210105",
@@ -552,149 +600,107 @@
         "specialist_confidence": "Moderate",
         "specialist_takeaway": "This paper evaluates Platelet-rich plasma, Bone marrow aspirate concentrate in relation to Ligament. Domain confidence is moderate. Full-text review should verify preparation, dose, comparator, safety, and clinical applicability before treatment decisions."
       }
-    ],
-    "biomechanics": [
-      {
-        "paper_id": "paper:pmid:43203278",
-        "title": "Global epidemiology and risk factors for musculoskeletal injuries in track and field athletes: a systematic review and meta-analysis.",
-        "journal_club_priority": 7.4,
-        "evidence_score": 9,
-        "specialist_confidence": "High",
-        "specialist_takeaway": "This study evaluates biomechanical outcomes. Biomechanics confidence is high. Interpret mechanical changes separately from clinical significance; changes in joint angles, forces, or stiffness do not necessarily translate into better performance or lower injury risk."
-      },
-      {
-        "paper_id": "paper:pmid:43216142",
-        "title": "Medial meniscectomy is associated with a distinct landing strategy compared with medial meniscal repair or no medial meniscal procedure after anterior cruciate ligament reconstruction.",
-        "journal_club_priority": 7.05,
-        "evidence_score": 6,
-        "specialist_confidence": "High",
-        "specialist_takeaway": "This study evaluates Landing mechanics. Biomechanics confidence is high. Interpret mechanical changes separately from clinical significance; changes in joint angles, forces, or stiffness do not necessarily translate into better performance or lower injury risk."
-      },
-      {
-        "paper_id": "paper:pmid:43198393",
-        "title": "A Novel Biofeedback Intervention Improves and Retains Squat Symmetry following Anterior Cruciate Ligament Reconstruction: A Secondary Analysis of a Randomized Controlled Trial.",
-        "journal_club_priority": 6.65,
-        "evidence_score": 7,
-        "specialist_confidence": "High",
-        "specialist_takeaway": "This study evaluates Kinematics, Kinetics, Force production, Landing mechanics. Biomechanics confidence is high. Interpret mechanical changes separately from clinical significance; changes in joint angles, forces, or stiffness do not necessarily translate into better performance or lower injury risk."
-      },
-      {
-        "paper_id": "paper:pmid:43216079",
-        "title": "Sex Differences in Trunk Kinematics During Landing: Implications for Biomechanical Pathways Linked to Non-contact ACL Injury Risk: A Systematic Review.",
-        "journal_club_priority": 6.25,
-        "evidence_score": 8,
-        "specialist_confidence": "High",
-        "specialist_takeaway": "This study evaluates Kinematics, Landing mechanics. Biomechanics confidence is high. Interpret mechanical changes separately from clinical significance; changes in joint angles, forces, or stiffness do not necessarily translate into better performance or lower injury risk."
-      },
-      {
-        "paper_id": "paper:pmid:43210749",
-        "title": "Gender and sport-type differences in artificial intelligence-derived movement quality indicators among youth multi-sport athletes.",
-        "journal_club_priority": 6.1,
-        "evidence_score": 6,
-        "specialist_confidence": "Moderate",
-        "specialist_takeaway": "This study evaluates biomechanical outcomes. Biomechanics confidence is moderate. Interpret mechanical changes separately from clinical significance; changes in joint angles, forces, or stiffness do not necessarily translate into better performance or lower injury risk."
-      }
     ]
   },
   "conflicting_evidence": [
     {
       "concept": "Sports Performance",
       "concept_type": "specialty",
-      "paper_count": 100,
-      "favorable": 6,
+      "paper_count": 104,
+      "favorable": 7,
       "neutral": 11,
-      "unfavorable": 3,
-      "average_evidence_score": 5.08,
+      "unfavorable": 1,
+      "average_evidence_score": 5.13,
       "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
     },
     {
       "concept": "Recovery",
       "concept_type": "performance_outcome",
-      "paper_count": 74,
-      "favorable": 4,
-      "neutral": 8,
-      "unfavorable": 2,
-      "average_evidence_score": 5.22,
+      "paper_count": 79,
+      "favorable": 5,
+      "neutral": 10,
+      "unfavorable": 0,
+      "average_evidence_score": 5.11,
       "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
     },
     {
       "concept": "Function",
       "concept_type": "outcome",
-      "paper_count": 59,
-      "favorable": 7,
-      "neutral": 4,
+      "paper_count": 56,
+      "favorable": 6,
+      "neutral": 5,
       "unfavorable": 2,
-      "average_evidence_score": 4.88,
+      "average_evidence_score": 4.89,
       "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
     },
     {
       "concept": "Recovery",
       "concept_type": "outcome",
-      "paper_count": 47,
+      "paper_count": 48,
       "favorable": 3,
-      "neutral": 5,
-      "unfavorable": 2,
-      "average_evidence_score": 5.36,
+      "neutral": 6,
+      "unfavorable": 0,
+      "average_evidence_score": 5.31,
       "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
     },
     {
       "concept": "Performance",
       "concept_type": "outcome",
-      "paper_count": 42,
+      "paper_count": 46,
       "favorable": 3,
       "neutral": 6,
-      "unfavorable": 2,
-      "average_evidence_score": 5.48,
-      "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
-    },
-    {
-      "concept": "Ligament and return-to-sport rehabilitation",
-      "concept_type": "clinical_area",
-      "paper_count": 38,
-      "favorable": 1,
-      "neutral": 5,
       "unfavorable": 1,
-      "average_evidence_score": 5.26,
+      "average_evidence_score": 5.52,
       "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
     },
     {
       "concept": "Womens Athlete Health",
       "concept_type": "specialty",
-      "paper_count": 33,
-      "favorable": 1,
-      "neutral": 3,
-      "unfavorable": 0,
-      "average_evidence_score": 5.21,
+      "paper_count": 45,
+      "favorable": 2,
+      "neutral": 4,
+      "unfavorable": 1,
+      "average_evidence_score": 5.33,
       "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
     },
     {
-      "concept": "Biomechanics",
-      "concept_type": "specialty",
-      "paper_count": 31,
-      "favorable": 1,
-      "neutral": 4,
+      "concept": "Ligament and return-to-sport rehabilitation",
+      "concept_type": "clinical_area",
+      "paper_count": 35,
+      "favorable": 0,
+      "neutral": 3,
       "unfavorable": 1,
-      "average_evidence_score": 4.71,
+      "average_evidence_score": 5.77,
+      "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
+    },
+    {
+      "concept": "Strength",
+      "concept_type": "outcome",
+      "paper_count": 31,
+      "favorable": 0,
+      "neutral": 5,
+      "unfavorable": 1,
+      "average_evidence_score": 5.35,
       "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
     },
     {
       "concept": "Pain",
       "concept_type": "outcome",
       "paper_count": 28,
-      "favorable": 5,
+      "favorable": 3,
       "neutral": 3,
-      "unfavorable": 1,
-      "average_evidence_score": 5.5,
+      "unfavorable": 0,
+      "average_evidence_score": 5.36,
       "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
     },
     {
-      "concept": "Return to sport",
+      "concept": "Strength",
       "concept_type": "performance_outcome",
-      "paper_count": 22,
-      "favorable": 1,
-      "neutral": 2,
-      "unfavorable": 0,
-      "average_evidence_score": 5.5,
+      "paper_count": 27,
+      "favorable": 0,
+      "neutral": 3,
+      "unfavorable": 1,
+      "average_evidence_score": 5.04,
       "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
     }
   ],
@@ -703,7 +709,7 @@
       "concept_id": "specialty:sports-performance",
       "concept_type": "specialty",
       "concept": "Sports Performance",
-      "paper_count": 100,
+      "paper_count": 104,
       "reasons": [
         "The available papers contain potentially conflicting result directions."
       ]
@@ -712,7 +718,7 @@
       "concept_id": "performance_outcome:recovery",
       "concept_type": "performance_outcome",
       "concept": "Recovery",
-      "paper_count": 74,
+      "paper_count": 79,
       "reasons": [
         "The available papers contain potentially conflicting result directions."
       ]
@@ -721,7 +727,7 @@
       "concept_id": "outcome:function",
       "concept_type": "outcome",
       "concept": "Function",
-      "paper_count": 59,
+      "paper_count": 56,
       "reasons": [
         "Average evidence quality is low.",
         "No paper is currently classified as practice-informing.",
@@ -732,7 +738,7 @@
       "concept_id": "outcome:recovery",
       "concept_type": "outcome",
       "concept": "Recovery",
-      "paper_count": 47,
+      "paper_count": 48,
       "reasons": [
         "The available papers contain potentially conflicting result directions."
       ]
@@ -741,17 +747,7 @@
       "concept_id": "outcome:performance",
       "concept_type": "outcome",
       "concept": "Performance",
-      "paper_count": 42,
-      "reasons": [
-        "No paper is currently classified as practice-informing.",
-        "The available papers contain potentially conflicting result directions."
-      ]
-    },
-    {
-      "concept_id": "clinical_area:ligament-and-return-to-sport-rehabilitation",
-      "concept_type": "clinical_area",
-      "concept": "Ligament and return-to-sport rehabilitation",
-      "paper_count": 38,
+      "paper_count": 46,
       "reasons": [
         "No paper is currently classified as practice-informing.",
         "The available papers contain potentially conflicting result directions."
@@ -761,20 +757,37 @@
       "concept_id": "specialty:womens-athlete-health",
       "concept_type": "specialty",
       "concept": "Womens Athlete Health",
-      "paper_count": 33,
+      "paper_count": 45,
       "reasons": [
         "The available papers contain potentially conflicting result directions."
+      ]
+    },
+    {
+      "concept_id": "clinical_area:ligament-and-return-to-sport-rehabilitation",
+      "concept_type": "clinical_area",
+      "concept": "Ligament and return-to-sport rehabilitation",
+      "paper_count": 35,
+      "reasons": [
+        "No paper is currently classified as practice-informing."
+      ]
+    },
+    {
+      "concept_id": "outcome:strength",
+      "concept_type": "outcome",
+      "concept": "Strength",
+      "paper_count": 31,
+      "reasons": [
+        "No paper is currently classified as practice-informing."
       ]
     },
     {
       "concept_id": "specialty:biomechanics",
       "concept_type": "specialty",
       "concept": "Biomechanics",
-      "paper_count": 31,
+      "paper_count": 30,
       "reasons": [
         "Average evidence quality is low.",
-        "No paper is currently classified as practice-informing.",
-        "The available papers contain potentially conflicting result directions."
+        "No paper is currently classified as practice-informing."
       ]
     },
     {
@@ -785,15 +798,6 @@
       "reasons": [
         "No paper is currently classified as practice-informing.",
         "The available papers contain potentially conflicting result directions."
-      ]
-    },
-    {
-      "concept_id": "outcome:strength",
-      "concept_type": "outcome",
-      "concept": "Strength",
-      "paper_count": 26,
-      "reasons": [
-        "No paper is currently classified as practice-informing."
       ]
     }
   ],
