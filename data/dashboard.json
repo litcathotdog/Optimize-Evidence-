@@ -1,14 +1,14 @@
 {
   "metadata": {
-    "generated_at": "2026-12-28T23:50:31.165265+00:00",
+    "generated_at": "2026-12-29T21:14:57.699652+00:00",
     "dashboard_version": "1.0"
   },
   "overview": {
     "total_papers": 150,
-    "knowledge_graph_nodes": 353,
-    "knowledge_graph_edges": 1132,
+    "knowledge_graph_nodes": 348,
+    "knowledge_graph_edges": 1199,
     "practice_informing_papers": 3,
-    "high_priority_papers": 9,
+    "high_priority_papers": 12,
     "conflicting_evidence_topics": 10,
     "evidence_gaps": 10
   },
@@ -90,19 +90,6 @@
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43217482/"
     },
     {
-      "paper_id": "paper:pmid:43234726",
-      "title": "Effects of intraoperative augmentation strategies on imaging-confirmed structural failure after arthroscopic repair of reparable full-thickness rotator cuff tears: a systematic review and network meta-analysis of randomised controlled trials.",
-      "clinical_area": "Orthobiologics and regenerative medicine",
-      "study_design": "Systematic review and meta-analysis",
-      "evidence_score": 9,
-      "statistics_score": 6,
-      "practitioner_relevance": 9,
-      "journal_club_priority": 7.9,
-      "practice_readiness": "Promising but preliminary",
-      "result_direction": "unclear",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43234726/"
-    },
-    {
       "paper_id": "paper:pmid:43175470",
       "title": "Time-Dependent Conservative Strategies for Lower-Limb DOMS and Post-Exercise Recovery in Endurance Athletes: A Systematic Review and Network Meta-Analysis.",
       "clinical_area": "Muscle injury and recovery",
@@ -129,6 +116,19 @@
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43215965/"
     },
     {
+      "paper_id": "paper:pmid:43194549",
+      "title": "Return to Sport After Anterior Cruciate Ligament Reconstruction: Evolving Evidence on Criteria, Timing, and Risk Management.",
+      "clinical_area": "Ligament and return-to-sport rehabilitation",
+      "study_design": "Systematic review",
+      "evidence_score": 9,
+      "statistics_score": 2,
+      "practitioner_relevance": 10,
+      "journal_club_priority": 7.35,
+      "practice_readiness": "Research-generating",
+      "result_direction": "unfavorable",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43194549/"
+    },
+    {
       "paper_id": "paper:pmid:43243175",
       "title": "Effects of VR Game-Guided Rehabilitation on Hand Function Recovery in Adolescents With Burns.",
       "clinical_area": "Sports performance",
@@ -140,6 +140,19 @@
       "practice_readiness": "Research-generating",
       "result_direction": "unclear",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43243175/"
+    },
+    {
+      "paper_id": "paper:pmid:43224628",
+      "title": "Sex Differences in Long-Term Activity Participation After Anterior Cruciate Ligament Reconstruction: A 10-Year Follow-Up of a Randomized Clinical Trial.",
+      "clinical_area": "Ligament and return-to-sport rehabilitation",
+      "study_design": "Randomized controlled trial",
+      "evidence_score": 9,
+      "statistics_score": 4,
+      "practitioner_relevance": 9,
+      "journal_club_priority": 7.25,
+      "practice_readiness": "Research-generating",
+      "result_direction": "unclear",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43224628/"
     },
     {
       "paper_id": "paper:pmid:43216142",
@@ -166,33 +179,20 @@
       "practice_readiness": "Research-generating",
       "result_direction": "unclear",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43245869/"
-    },
-    {
-      "paper_id": "paper:pmid:43244167",
-      "title": "Sex Differences in Adolescents' Psychological Responses to Sport-Related Concussion and Their Association With Time to Medical Clearance to Return To Sport.",
-      "clinical_area": "Ligament and return-to-sport rehabilitation",
-      "study_design": "Prospective cohort study",
-      "evidence_score": 8,
-      "statistics_score": 5,
-      "practitioner_relevance": 8,
-      "journal_club_priority": 6.9,
-      "practice_readiness": "Promising but preliminary",
-      "result_direction": "unclear",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43244167/"
     }
   ],
   "specialty_summary": [
     {
       "specialty": "sports_performance",
-      "paper_count": 100
+      "paper_count": 107
     },
     {
       "specialty": "womens_athlete_health",
-      "paper_count": 31
+      "paper_count": 38
     },
     {
       "specialty": "biomechanics",
-      "paper_count": 27
+      "paper_count": 36
     },
     {
       "specialty": "regenerative_medicine",
@@ -217,7 +217,7 @@
     {
       "concept": "Sports Performance",
       "concept_type": "specialty",
-      "paper_count": 100,
+      "paper_count": 107,
       "reasons": [
         "The available papers contain potentially conflicting result directions."
       ]
@@ -225,7 +225,7 @@
     {
       "concept": "Recovery",
       "concept_type": "performance_outcome",
-      "paper_count": 68,
+      "paper_count": 69,
       "reasons": [
         "The available papers contain potentially conflicting result directions."
       ]
@@ -233,7 +233,7 @@
     {
       "concept": "Function",
       "concept_type": "outcome",
-      "paper_count": 48,
+      "paper_count": 51,
       "reasons": [
         "The available papers contain potentially conflicting result directions."
       ]
@@ -241,15 +241,7 @@
     {
       "concept": "Ligament and return-to-sport rehabilitation",
       "concept_type": "clinical_area",
-      "paper_count": 42,
-      "reasons": [
-        "The available papers contain potentially conflicting result directions."
-      ]
-    },
-    {
-      "concept": "Recovery",
-      "concept_type": "outcome",
-      "paper_count": 41,
+      "paper_count": 46,
       "reasons": [
         "The available papers contain potentially conflicting result directions."
       ]
@@ -257,39 +249,49 @@
     {
       "concept": "Performance",
       "concept_type": "outcome",
-      "paper_count": 37,
+      "paper_count": 44,
       "reasons": [
         "The available papers contain potentially conflicting result directions."
       ]
     },
     {
-      "concept": "Pain",
+      "concept": "Recovery",
       "concept_type": "outcome",
-      "paper_count": 31,
+      "paper_count": 43,
       "reasons": [
         "The available papers contain potentially conflicting result directions."
       ]
     },
     {
-      "concept": "Strength",
-      "concept_type": "outcome",
-      "paper_count": 29,
+      "concept": "Womens Athlete Health",
+      "concept_type": "specialty",
+      "paper_count": 38,
       "reasons": [
+        "The available papers contain potentially conflicting result directions."
+      ]
+    },
+    {
+      "concept": "Biomechanics",
+      "concept_type": "specialty",
+      "paper_count": 36,
+      "reasons": [
+        "Average evidence quality is low.",
         "No paper is currently classified as practice-informing."
       ]
     },
     {
       "concept": "Return to sport",
       "concept_type": "performance_outcome",
-      "paper_count": 28,
+      "paper_count": 32,
       "reasons": [
-        "No paper is currently classified as practice-informing."
+        "No paper is currently classified as practice-informing.",
+        "The available papers contain potentially conflicting result directions."
       ]
     },
     {
-      "concept": "Biomechanics",
-      "concept_type": "specialty",
-      "paper_count": 27,
+      "concept": "Strength",
+      "concept_type": "outcome",
+      "paper_count": 32,
       "reasons": [
         "No paper is currently classified as practice-informing."
       ]
@@ -299,91 +301,91 @@
     {
       "concept": "Sports Performance",
       "concept_type": "specialty",
-      "paper_count": 100,
-      "favorable": 3,
-      "neutral": 5,
-      "unfavorable": 2,
+      "paper_count": 107,
+      "favorable": 5,
+      "neutral": 6,
+      "unfavorable": 3,
       "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
     },
     {
       "concept": "Recovery",
       "concept_type": "performance_outcome",
-      "paper_count": 68,
-      "favorable": 3,
+      "paper_count": 69,
+      "favorable": 4,
       "neutral": 3,
-      "unfavorable": 2,
+      "unfavorable": 1,
       "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
     },
     {
       "concept": "Function",
       "concept_type": "outcome",
-      "paper_count": 48,
-      "favorable": 1,
+      "paper_count": 51,
+      "favorable": 2,
       "neutral": 4,
-      "unfavorable": 2,
+      "unfavorable": 4,
       "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
     },
     {
       "concept": "Ligament and return-to-sport rehabilitation",
       "concept_type": "clinical_area",
-      "paper_count": 42,
-      "favorable": 1,
-      "neutral": 5,
-      "unfavorable": 0,
-      "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
-    },
-    {
-      "concept": "Recovery",
-      "concept_type": "outcome",
-      "paper_count": 41,
-      "favorable": 3,
-      "neutral": 2,
-      "unfavorable": 1,
+      "paper_count": 46,
+      "favorable": 2,
+      "neutral": 6,
+      "unfavorable": 2,
       "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
     },
     {
       "concept": "Performance",
       "concept_type": "outcome",
-      "paper_count": 37,
-      "favorable": 2,
+      "paper_count": 44,
+      "favorable": 1,
       "neutral": 1,
       "unfavorable": 2,
       "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
     },
     {
-      "concept": "Pain",
+      "concept": "Recovery",
       "concept_type": "outcome",
-      "paper_count": 31,
-      "favorable": 1,
+      "paper_count": 43,
+      "favorable": 3,
       "neutral": 2,
-      "unfavorable": 1,
+      "unfavorable": 0,
       "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
     },
     {
       "concept": "Womens Athlete Health",
       "concept_type": "specialty",
-      "paper_count": 31,
-      "favorable": 0,
+      "paper_count": 38,
+      "favorable": 1,
       "neutral": 2,
+      "unfavorable": 2,
+      "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
+    },
+    {
+      "concept": "Biomechanics",
+      "concept_type": "specialty",
+      "paper_count": 36,
+      "favorable": 0,
+      "neutral": 5,
       "unfavorable": 1,
       "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
     },
     {
-      "concept": "Muscle injury and recovery",
-      "concept_type": "clinical_area",
-      "paper_count": 20,
+      "concept": "Return to sport",
+      "concept_type": "performance_outcome",
+      "paper_count": 32,
       "favorable": 2,
       "neutral": 1,
-      "unfavorable": 0,
+      "unfavorable": 1,
       "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
     },
     {
-      "concept": "Recovery physiology",
-      "concept_type": "clinical_area",
-      "paper_count": 18,
+      "concept": "Strength",
+      "concept_type": "outcome",
+      "paper_count": 32,
       "favorable": 0,
-      "neutral": 1,
-      "unfavorable": 2,
+      "neutral": 5,
+      "unfavorable": 1,
       "discussion_point": "Evidence direction is inconsistent across the currently indexed studies. Differences in study design, population, intervention protocol, comparator, or outcome definition should be examined."
     }
   ],
